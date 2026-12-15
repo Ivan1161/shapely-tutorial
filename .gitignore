@@ -7,9 +7,6 @@ venv/
 .pytest_cache/
 __marimo__/
 
-# Data (lightning data often may not be redistributed)
-data/*
-!data/README.md
 
 # Editor and system
 .vscode/
