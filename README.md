@@ -22,12 +22,7 @@ Requires Python 3.10 or newer.
 
 
 
-## Tests
 
-```bash
-pip install -r requirements-dev.txt
-pytest
-```
 
 ## Further reading
 
@@ -35,6 +30,3 @@ pytest
 - GeoPandas documentation: <https://geopandas.org/>
 - marimo documentation: <https://docs.marimo.io/>
 
-## License
-
-MIT, see `LICENSE`. The data used in the notebook is **not** covered by this license.
